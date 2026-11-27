@@ -1,0 +1,9 @@
+E9 IMÓVEIS — versão integrada
+Extraia o ZIP inteiro. No Windows, clique duas vezes em INICIAR.bat.
+Requisito: Node.js 22.13 ou superior. Não precisa npm install nem servidor MySQL.
+Alternativa: node server.js, depois http://localhost:3000.
+Não abra o HTML diretamente: nesse caso ele não usa o banco.
+O HTML e SQL originais foram preservados. O servidor adapta a página em memória.
+SQLite mantém os registros originais; o arquivo e9.sqlite guarda os novos contatos autorizados.
+O WhatsApp abre uma conversa, mas o envio depende do usuário. Não há chatbot visual no HTML original.
+Não exponha este servidor local diretamente à internet.
